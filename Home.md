@@ -1,0 +1,1 @@
+Implements the multiple data-driven missing imputation method for time series, described in the article "Multiple Data-Driven Missing Imputation for Wind Energy Datasets" by Sergii Kavun and Alina Zamula (DOI: 10.2139/ssrn.4524725).
